@@ -3,6 +3,7 @@ import Footer from "../components/layout/Footer"
 import Hero from "../components/home/Hero"
 import AboutSection from "../components/home/AboutSection"
 import BenefitsGrid from "../components/home/BenefitsGrid"
+import WellnessBenefits from "../components/home/WellnessBenefits"
 import ServicesCircular from "../components/home/ServicesCircular"
 import HygieneProtocol from "../components/home/HygieneProtocol"
 import GallerySection from "../components/home/GallerySection"
@@ -16,6 +17,7 @@ export default function Home() {
         <Hero />
         <AboutSection />
         <BenefitsGrid />
+        <WellnessBenefits />
         <ServicesCircular />
         <HygieneProtocol />
         <GallerySection />
