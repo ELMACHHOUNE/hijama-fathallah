@@ -6,7 +6,6 @@ import BenefitsGrid from "../components/home/BenefitsGrid"
 import WellnessBenefits from "../components/home/WellnessBenefits"
 import ServicesCircular from "../components/home/ServicesCircular"
 import HygieneProtocol from "../components/home/HygieneProtocol"
-import GallerySection from "../components/home/GallerySection"
 import ContactCTA from "../components/home/ContactCTA"
 
 export default function Home() {
@@ -20,7 +19,6 @@ export default function Home() {
         <WellnessBenefits />
         <ServicesCircular />
         <HygieneProtocol />
-        <GallerySection />
         <ContactCTA />
       </main>
       <Footer />

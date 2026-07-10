@@ -32,7 +32,7 @@ export const HoverEffect = ({
           <AnimatePresence>
             {hoveredIndex === idx && (
               <motion.span
-                className="absolute inset-0 block h-full w-full rounded-[20px] bg-[#D1CDC7]/40"
+                className="absolute inset-0 block h-full w-full rounded-[20px] bg-teal-600/15"
                 layoutId="hoverBackground"
                 initial={{ opacity: 0 }}
                 animate={{
@@ -66,7 +66,7 @@ export const Card = ({
   return (
     <div
       className={cn(
-        "relative z-20 h-full w-full overflow-hidden rounded-[20px] border border-white/30 bg-white p-2 shadow-elevation-1 transition-shadow group-hover:shadow-elevation-2",
+        "relative z-20 h-full w-full overflow-hidden rounded-[20px] border border-white/30 bg-white p-2 shadow-elevation-1 transition-all group-hover:border-teal-500/30 group-hover:shadow-elevation-2",
         className,
       )}
     >
