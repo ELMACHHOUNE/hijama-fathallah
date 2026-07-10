@@ -42,6 +42,22 @@
     "p2": "Pompes d'aspiration et matériel clinique rigoureusement désinfectés à chaque séance.",
     "p3": "Gestion et élimination stricte des déchets médicaux selon les normes sanitaires."
   },
+  "wellness": {
+    "title": "Les bienfaits",
+    "subtitle": "Pourquoi choisir la hijama\u00A0?",
+    "circulation_title": "Stimule la circulation sanguine",
+    "circulation_desc": "Active le flux vasculaire pour une meilleure oxygénation des tissus et une récupération naturelle accélérée.",
+    "pain_title": "Soulage la douleur",
+    "pain_desc": "Réduit les tensions musculaires, les maux de dos chroniques et les inflammations articulaires grâce à l'effet de suction ciblée.",
+    "immune_title": "Renforce l'immunité",
+    "immune_desc": "Stimule le système lymphatique et active les défenses naturelles du corps pour prévenir les maladies saisonnières.",
+    "detox_title": "Détoxifie le corps",
+    "detox_desc": "Extrait les toxines accumulées, le sang stagnant et les déchets métaboliques pour purifier l'organisme en profondeur.",
+    "relax_title": "Relaxation et réduction du stress",
+    "relax_desc": "Procure une détente profonde, apaise le système nerveux et favorise un état de bien-être mental et physique durable.",
+    "health_title": "Améliore la santé globale",
+    "health_desc": "Rééquilibre les énergies vitales, améliore la qualité du sommeil et renforce la vitalité générale au quotidien."
+  },
   "contact": {
     "title": "Planifiez Votre Séance Dès Aujourd'hui",
     "subtitle": "Basé à Casablanca, notre cabinet vous accueille sur rendez-vous pour un accompagnement personnalisé.",

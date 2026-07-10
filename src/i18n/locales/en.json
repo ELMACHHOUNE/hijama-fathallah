@@ -42,6 +42,22 @@
     "p2": "High-precision mechanical suction handles and clinical surfaces deeply sterilized.",
     "p3": "Immediate, safe biomedical waste disposal following international safety standards."
   },
+  "wellness": {
+    "title": "Wellness Benefits",
+    "subtitle": "Why choose hijama?",
+    "circulation_title": "Boosts Blood Circulation",
+    "circulation_desc": "Activates vascular flow for better tissue oxygenation and accelerated natural recovery.",
+    "pain_title": "Relieves Pain",
+    "pain_desc": "Reduces muscle tension, chronic back pain, and joint inflammation through targeted suction therapy.",
+    "immune_title": "Strengthens Immunity",
+    "immune_desc": "Stimulates the lymphatic system and activates the body's natural defenses to prevent seasonal illnesses.",
+    "detox_title": "Detoxifies the Body",
+    "detox_desc": "Extracts accumulated toxins, stagnant blood, and metabolic waste to deeply purify the body.",
+    "relax_title": "Relaxation & Stress Relief",
+    "relax_desc": "Provides deep relaxation, soothes the nervous system, and promotes lasting mental and physical well-being.",
+    "health_title": "Improves Overall Health",
+    "health_desc": "Rebalances vital energies, improves sleep quality, and boosts daily vitality."
+  },
   "contact": {
     "title": "Begin Your Healing Journey",
     "subtitle": "Located in Casablanca. Open throughout the week strictly by premium appointment booking.",
