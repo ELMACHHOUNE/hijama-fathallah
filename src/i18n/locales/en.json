@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "about": "About",
+    "benefits": "Benefits",
+    "services": "Services",
+    "hygiene": "Hygiene",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Certified Center in Casablanca",
+    "title": "Hijama Fathallah — Premium Medical & Holistic Cupping",
+    "subtitle": "Experience the therapeutic power of professional and prophetic Hijama, delivered under strict clinical hygiene protocols using medical-grade equipment.",
+    "cta": "Book via WhatsApp Now"
+  },
+  "about": {
+    "title": "About Hijama Fathallah",
+    "description": "Based in Casablanca, we offer premium cupping therapy services blending trusted Prophetic medicine with modern physical therapy insights. We stand firmly for patient safety, utilizing 100% sterile single-use disposable kits for every treatment."
+  },
+  "benefits": {
+    "title": "Therapeutic Benefits",
+    "subtitle": "How Hijama restores balance and vitality to your body",
+    "detox_title": "Deep Body Detox",
+    "detox_desc": "Efficiently draws out stagnant blood cells, tissue debris, and toxic accumulations.",
+    "blood_title": "Enhanced Circulation",
+    "blood_desc": "Promotes smooth cardiovascular flow, relieving deep tissue congestion.",
+    "immune_title": "Immune Boosting",
+    "immune_desc": "Triggers lymphatic drainage and activates localized biological healing responses."
+  },
+  "services": {
+    "title": "Our Specialized Therapies",
+    "wet_title": "Wet Cupping (Hijama)",
+    "wet_desc": "Gentle extraction of impurities through micro-scratches on the surface of the skin.",
+    "dry_title": "Dry Cupping",
+    "dry_desc": "Suction-only cupping used to release tight muscles and increase systemic blood flow.",
+    "sliding_title": "Sliding / Massage Cupping",
+    "sliding_desc": "Moving cups across oiled skin to mimic deep tissue massage and break up knots."
+  },
+  "hygiene": {
+    "title": "100% Sterile & Safety Protocols",
+    "subtitle": "Your physical health is our absolute priority",
+    "p1": "Transparent medical-grade cups opened fresh out of single-use packs for every client.",
+    "p2": "High-precision mechanical suction handles and clinical surfaces deeply sterilized.",
+    "p3": "Immediate, safe biomedical waste disposal following international safety standards."
+  },
+  "contact": {
+    "title": "Begin Your Healing Journey",
+    "subtitle": "Located in Casablanca. Open throughout the week strictly by premium appointment booking.",
+    "cta_button": "Chat Directly on WhatsApp",
+    "whatsapp_text": "Hello Hijama Fathallah, I would like to inquire about booking a Hijama cupping session."
+  }
+}

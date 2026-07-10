@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "about": "À Propos",
+    "benefits": "Bienfaits",
+    "services": "Services",
+    "hygiene": "Hygiène",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Service Agréé à Casablanca",
+    "title": "Hijama Fathallah — Soins Thérapeutiques & Médicaux",
+    "subtitle": "Découvrez les bienfaits profonds de la Hijama traditionnelle et médicale, dispensée selon des protocoles d'hygiène rigoureux avec un matériel de qualité premium.",
+    "cta": "Prendre RDV via WhatsApp"
+  },
+  "about": {
+    "title": "À Propos de Hijama Fathallah",
+    "description": "Situé à Casablanca, notre cabinet propose des séances de Hijama professionnelles alliant médecine prophétique et approches cliniques modernes. Notre priorité absolue est votre sécurité, garantie par l'utilisation exclusive de kits de ventouses stériles à usage unique."
+  },
+  "benefits": {
+    "title": "Bienfaits Thérapeutiques",
+    "subtitle": "Comment la Hijama revitalise votre corps au quotidien",
+    "detox_title": "Détoxification Organique",
+    "detox_desc": "Aide à extraire le sang stagnant, les impuretés accumulées et les toxines musculaires.",
+    "blood_title": "Circulation Sanguine",
+    "blood_desc": "Stimule le flux vasculaire et réduit efficacement les congestions et inflammations.",
+    "immune_title": "Système Immunitaire",
+    "immune_desc": "Active les réponses lymphatiques et renforce les défenses naturelles de l'organisme."
+  },
+  "services": {
+    "title": "Nos Prestations Spécialisées",
+    "wet_title": "Hijama Humide (Cupping Thérapeutique)",
+    "wet_desc": "Extraction douce des toxines par micro-incisions superficielles et indolores.",
+    "dry_title": "Hijama Sèche",
+    "dry_desc": "Application des ventouses sans incision pour stimuler les flux énergétiques et soulager le dos.",
+    "sliding_title": "Hijama Massante (Mobile)",
+    "sliding_desc": "Utilisation d'huiles naturelles associées au mouvement des ventouses pour détendre les muscles."
+  },
+  "hygiene": {
+    "title": "Sécurité & Protocole d'Hygiène 100%",
+    "subtitle": "Votre santé mérite une hygiène irréprochable",
+    "p1": "Ventouses médicales transparentes à usage unique, déballées devant le patient.",
+    "p2": "Pompes d'aspiration et matériel clinique rigoureusement désinfectés à chaque séance.",
+    "p3": "Gestion et élimination stricte des déchets médicaux selon les normes sanitaires."
+  },
+  "contact": {
+    "title": "Planifiez Votre Séance Dès Aujourd'hui",
+    "subtitle": "Basé à Casablanca, notre cabinet vous accueille sur rendez-vous pour un accompagnement personnalisé.",
+    "cta_button": "Discuter sur WhatsApp",
+    "whatsapp_text": "Bonjour Hijama Fathallah, je souhaite planifier une séance de Hijama."
+  }
+}
