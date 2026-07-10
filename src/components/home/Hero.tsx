@@ -2,7 +2,7 @@ import { MessageCircle } from "lucide-react"
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen overflow-hidden">
+    <section className="relative min-h-screen overflow-hidden bg-canvas">
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: "url(/images/hijama-hero.png)" }}
@@ -10,10 +10,10 @@ export default function Hero() {
 
       <div className="fixed bottom-8 right-8 z-50 animate-bounce">
         <a
-          href="https://wa.me/212600000000"
+          href="https://wa.me/212621294967"
           target="_blank"
           rel="noopener noreferrer"
-          className="flex h-14 w-14 items-center justify-center rounded-full bg-emerald-500 text-white shadow-lg shadow-emerald-600/30 transition-colors hover:bg-emerald-600"
+          className="flex h-14 w-14 items-center justify-center rounded-full bg-whatsapp text-white shadow-whatsapp transition-colors hover:brightness-110"
         >
           <MessageCircle size={24} />
         </a>

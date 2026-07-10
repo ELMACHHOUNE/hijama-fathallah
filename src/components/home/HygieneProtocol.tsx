@@ -7,24 +7,27 @@ export default function HygieneProtocol() {
   const { t } = useTranslation()
 
   return (
-    <section id="hygiene" className="bg-slate-50 px-4 py-20 sm:py-28">
+    <section id="hygiene" className="bg-canvas px-4 py-24 sm:py-32">
       <div className="mx-auto max-w-6xl">
-        <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-            {t("hygiene.title")}
-          </h2>
-          <p className="mt-3 text-lg text-slate-500">
+        <div className="mx-auto mb-16 max-w-2xl text-center">
+          <div className="mb-4 inline-flex items-center gap-2">
+            <span className="h-2 w-2 rounded-full bg-teal-600" />
+            <span className="text-sm font-bold uppercase tracking-[0.04em] text-teal-600">
+              {t("hygiene.title")}
+            </span>
+          </div>
+          <p className="text-lg font-[450] leading-[1.4] text-slate-gray">
             {t("hygiene.subtitle")}
           </p>
         </div>
 
-        <div className="mt-12 grid items-center gap-12 lg:grid-cols-2">
-          <div className="order-2 lg:order-1">
-            <div className="rounded-xl border border-slate-200 bg-white p-2 shadow-sm">
-              <div className="flex aspect-v4 items-center justify-center rounded-lg bg-gradient-to-br from-teal-50 to-emerald-50 p-8">
+        <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+          <div className="flex justify-center lg:justify-start">
+            <div className="w-full max-w-md overflow-hidden rounded-[40px] bg-white shadow-elevation-2">
+              <div className="flex aspect-[4/3] items-center justify-center bg-gradient-to-br from-teal-50 to-emerald-50 p-8">
                 <div className="text-center">
-                  <div className="text-6xl font-bold text-teal-200">100%</div>
-                  <div className="mt-2 text-sm font-medium text-teal-600">
+                  <div className="text-7xl font-bold text-teal-600/30">100%</div>
+                  <div className="mt-2 text-sm font-medium tracking-[0.04em] text-teal-600">
                     {t("hygiene.title")}
                   </div>
                 </div>
@@ -32,14 +35,14 @@ export default function HygieneProtocol() {
             </div>
           </div>
 
-          <div className="order-1 lg:order-2 space-y-6">
+          <div className="space-y-8">
             {steps.map((step) => (
               <div key={step} className="flex gap-4">
                 <CheckCircle2
                   size={22}
                   className="mt-0.5 shrink-0 text-teal-600"
                 />
-                <p className="text-base leading-relaxed text-slate-600">
+                <p className="text-base font-[450] leading-[1.4] text-charcoal">
                   {t(`hygiene.${step}`)}
                 </p>
               </div>

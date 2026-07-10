@@ -1,18 +1,33 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,400;0,450;0,500;0,600;0,700;1,400;1,500&family=Cairo:wght@400;500;600;700&family=Inter:wght@400;450;500;600;700&display=swap");
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-canvas: #F3F0EE;
+  --color-lifted: #FCFBFA;
+  --color-velvet: #0A2A26;
+  --color-teal-600: #0D9488;
+  --color-teal-500: #14B8A6;
+  --color-mint: #2DD4BF;
+  --color-amber: #D97706;
+  --color-ochre: #92400E;
+  --color-whatsapp: #25D366;
+  --color-charcoal: #262627;
+  --color-slate-gray: #696969;
+  --color-granite: #555555;
+  --color-taupe: #D1CDC7;
+  --color-soft-bone: #F4F4F4;
+
+  --font-sans: "Sofia Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-elevation-1: 0px 4px 24px 0px rgba(13, 144, 136, 0.04);
+  --shadow-elevation-2: 0px 24px 48px 0px rgba(10, 42, 38, 0.06);
+  --shadow-whatsapp: 0px 12px 24px rgba(37, 211, 102, 0.3);
 }
 
 [dir="rtl"] body {
-  font-family: "Tajawal", sans-serif;
+  font-family: "Cairo", "Tajawal", sans-serif;
 }
 
 html {
   scroll-behavior: smooth;
-}
-
-.aspect-v4 {
-  aspect-ratio: 4 / 3;
 }

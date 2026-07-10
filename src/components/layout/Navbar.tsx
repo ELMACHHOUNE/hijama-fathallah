@@ -23,16 +23,16 @@ export default function Navbar() {
   }
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 border-b border-slate-200/60 bg-white/80 backdrop-blur-md">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
+    <header className="fixed top-6 left-1/2 z-50 w-full max-w-5xl -translate-x-1/2 px-4">
+      <div className="flex items-center justify-between rounded-[999px] bg-white px-6 py-3 shadow-elevation-1">
         <a href="#" className="flex items-center gap-2">
-          <img src="/images/logo.png" alt="Hijama Fathallah" className="h-9 w-auto" />
-          <span className="text-xl font-bold tracking-tight text-teal-700">
+          <img src="/images/logo.png" alt="Hijama Fathallah" className="h-8 w-auto" />
+          <span className="text-base font-medium tracking-[-0.03em] text-velvet">
             Hijama Fathallah
           </span>
         </a>
 
-        <nav className="hidden items-center gap-6 md:flex">
+        <nav className="hidden items-center gap-8 md:flex">
           {navLinks.map(({ key, href }) => (
             <a
               key={key}
@@ -41,7 +41,7 @@ export default function Navbar() {
                 e.preventDefault()
                 handleClick(href)
               }}
-              className="text-sm font-medium text-slate-600 transition-colors hover:text-teal-600"
+              className="text-base font-medium tracking-[-0.03em] text-charcoal transition-colors hover:text-teal-600"
             >
               {t(`nav.${key}`)}
             </a>
@@ -53,7 +53,7 @@ export default function Navbar() {
           <LangSwitcher />
           <button
             onClick={() => setOpen(!open)}
-            className="rounded-lg p-2 text-slate-600 hover:bg-slate-100"
+            className="rounded-full p-2 text-charcoal hover:bg-canvas"
             aria-label="Toggle menu"
           >
             {open ? <X size={20} /> : <Menu size={20} />}
@@ -63,7 +63,7 @@ export default function Navbar() {
 
       <div
         className={cn(
-          "overflow-hidden border-t border-slate-200/60 bg-white transition-all duration-300 md:hidden",
+          "mt-2 overflow-hidden rounded-[20px] bg-white shadow-elevation-1 transition-all duration-300 md:hidden",
           open ? "max-h-80 opacity-100" : "max-h-0 opacity-0",
         )}
       >
@@ -76,7 +76,7 @@ export default function Navbar() {
                 e.preventDefault()
                 handleClick(href)
               }}
-              className="rounded-lg px-3 py-2 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100 hover:text-teal-600"
+              className="rounded-[20px] px-4 py-2 text-base font-medium tracking-[-0.03em] text-charcoal transition-colors hover:bg-canvas hover:text-teal-600"
             >
               {t(`nav.${key}`)}
             </a>

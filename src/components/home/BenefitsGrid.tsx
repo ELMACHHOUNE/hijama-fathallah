@@ -1,6 +1,11 @@
 import { useTranslation } from "react-i18next"
 import { Activity, ShieldAlert, Sparkles } from "lucide-react"
-import { Card, CardContent, CardDescription, CardTitle } from "../../ui/card"
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardTitle,
+} from "../../ui/card"
 
 const benefits = [
   { key: "detox", icon: ShieldAlert },
@@ -12,31 +17,34 @@ export default function BenefitsGrid() {
   const { t } = useTranslation()
 
   return (
-    <section id="benefits" className="bg-slate-50 px-4 py-20 sm:py-28">
+    <section id="benefits" className="bg-canvas px-4 py-24 sm:py-32">
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-            {t("benefits.title")}
-          </h2>
-          <p className="mt-3 text-lg text-slate-500">
+          <div className="mb-4 inline-flex items-center gap-2">
+            <span className="h-2 w-2 rounded-full bg-teal-600" />
+            <span className="text-sm font-bold uppercase tracking-[0.04em] text-teal-600">
+              {t("benefits.title")}
+            </span>
+          </div>
+          <p className="text-lg font-[450] leading-[1.4] text-slate-gray">
             {t("benefits.subtitle")}
           </p>
         </div>
 
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {benefits.map(({ key, icon: Icon }) => (
             <Card
               key={key}
-              className="group border-slate-200 transition-all hover:border-teal-500/30 hover:shadow-lg hover:shadow-teal-500/5"
+              className="group border-[#D1CDC7] transition-all hover:shadow-elevation-2"
             >
-              <CardContent className="p-6">
-                <div className="mb-4 inline-flex rounded-xl bg-teal-50 p-3 text-teal-600 ring-1 ring-teal-100">
-                  <Icon size={24} />
+              <CardContent className="p-8">
+                <div className="mb-5 inline-flex rounded-full bg-white p-3.5 text-teal-600 shadow-sm ring-1 ring-[#D1CDC7]">
+                  <Icon size={22} />
                 </div>
                 <CardTitle className="mb-2">
                   {t(`benefits.${key}_title`)}
                 </CardTitle>
-                <CardDescription className="text-base leading-relaxed">
+                <CardDescription className="text-base">
                   {t(`benefits.${key}_desc`)}
                 </CardDescription>
               </CardContent>
